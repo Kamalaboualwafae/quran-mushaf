@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0A1526">
+<title>القرآن الكريم</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="30" height="30"><g fill="none" stroke="#BC9857" stroke-width="1.4"><rect x="10" y="10" width="28" height="28"/><rect x="10" y="10" width="28" height="28" transform="rotate(45 24 24)"/><circle cx="24" cy="24" r="3.2"/></g></svg>
+      </span>
+      <div class="titles">
+        <h1>القرآن الكريم</h1>
+        <p>المصحف الشريف · ١١٤ سورة · ٦٢٣٦ آية</p>
+      </div>
+      <button id="infoBtn" class="icon-btn" aria-label="عن التطبيق">؟</button>
+    </div>
+    <div class="searchwrap">
+      <input id="q" type="search" placeholder="قلّب على سورة أو آية…" autocomplete="off">
+      <span class="sicon" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.2"/><path d="M15.2 15.2 20 20"/></svg></span>
+    </div>
+  </header>
+
+  <button id="resumeStrip" class="resume hidden" type="button"></button>
+  <main id="list"></main>
+  <footer id="credit" style="margin-top:auto;padding:16px 16px 24px;text-align:center;font-family:var(--f-ui);font-size:11px;line-height:1.75;color:var(--muted);opacity:.9;letter-spacing:.2px">صنعة من طرف <span style="unicode-bidi:isolate;direction:ltr;white-space:nowrap">Kamal Aboualwafaee</span></footer>
+  <section id="detail" class="screen hidden"></section>
+  <section id="about" class="screen hidden"></section>
+</div>
+<audio id="au" preload="none"></audio>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
